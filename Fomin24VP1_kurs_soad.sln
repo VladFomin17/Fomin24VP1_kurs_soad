@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fomin24VP1_kurs_soad", "Fomin24VP1_kurs_soad\Fomin24VP1_kurs_soad.csproj", "{7606EDC9-C720-4D21-A317-5FF8E49A4506}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7606EDC9-C720-4D21-A317-5FF8E49A4506}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7606EDC9-C720-4D21-A317-5FF8E49A4506}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7606EDC9-C720-4D21-A317-5FF8E49A4506}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7606EDC9-C720-4D21-A317-5FF8E49A4506}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AF492781-3580-4718-9563-FDE6F8D15E76}
+	EndGlobalSection
+EndGlobal
